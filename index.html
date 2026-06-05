@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - MONIQUE TEFANG</title>
+   <style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:white;
+    color: #1E293B;
+}
+
+header{
+    background:#1e3a8a;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    text-align: center;
+    padding:60px;
+}
+section{
+    padding:40px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#1e3a8a;
+    font-size: 38px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.8);
+}
+
+.project{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.8);
+    transition: 0.3s;
+    border-left: #8a761e 5px solid;
+    border-right: #8a761e 5px solid;
+}
+
+footer{
+    text-align:center;
+    background:#1e3a8a;
+    color:white;
+    padding:15px;
+}
+p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+.competences-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top: 30px;
+}
+.competence {
+    background:white;
+    width: 260px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+    flex:1 1 200px;
+}
+.competence h3{
+    margin-bottom:15px;
+    color:#1e3a8a;
+}
+.projects {
+    display:flex;
+    flex-wrap:wrap;
+}
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+   </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h2 class="logo"> Tefang Anoubon Monique Gavanelle</h2>
+            <ul class="menu">
+                <li><a href="#apropos">A propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>TEFANG ANOUBON MONIQUE GAVANELLE</h1>
+            <p>Etudiante en Génie Informatique</p>
+         </div>
+    </header>
+    <section id="apropos">
+        <h2>A propos de moi</h2>
+        <p>Je suis une étudiante en informatique passionnée par le développement web , les bases de données et la conception d'interfaces utilisateurs. J'aime créer des solutions innovantes et apprendre de nouvelles compétences pour améliorer mes projets.</p>
+    </section>
+    <section id="competences">
+        <h2>Compétences</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Développement Web</h3>
+                <p>HTML, CSS</p>
+            </div>
+            <div class="card">
+                <h3>Base de données</h3>
+                <p>AnalyseSI,MySQL</p>
+            </div>
+            <div class="card">
+                <h3>Conception d'Interfaces</h3>
+                <p>Figma, Canvas</p>
+            </div>
+            <div class="card">
+                <h3>Langages de Programmation</h3>
+                <p>Python</p>
+            </div>
+            <div class="card">
+                <h3>Gestion de Projets</h3>
+                <p>Gantt Projet</p>
+            </div>
+            <div class="card">
+                <h3>modelisation des SI</h3>
+                <p>windesign</p>
+        </div>
+    </section>
+    <section id="projects">
+        <h2>Mes Projets</h2>
+        <div class="project">
+            <h3>Projet de Développement Web</h3>
+            <p>Création d'un site web des iut cameroun responsive avec HTML.</p>
+        </div>
+        <div class="project">
+            <h3>Projet de Base de Données</h3>
+            <p>Conception et implémentation d'une base de données pour une application de gestion des entreprise, utilisant analyseSI.</p>
+        </div>
+        <div class="project">
+            <h3>Projet de Conception d'Interface</h3>
+            <p>Création d'une interface utilisateur pour une application mobile eco-habit, en utilisant Figma et Canvas.</p>
+        </div>
+        <div class="project">
+            <h3>Projet de Programmation</h3>
+            <p>Développement d'une application de football qui génère un match réelle en utilisant Python et Tkinter.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email : tefangmonique@gmail.com</p>
+        <p>Téléphone : +237 6 91 45 38 90</p>
+    </section>
+    <footer>
+        <p>&copy; 2026 Monique Tefang.</p>
+    </footer>
+</body>
+</html>
